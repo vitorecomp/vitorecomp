@@ -11,9 +11,9 @@ Senior Software Engineer and Architect with a proven track record of driving dig
 
 | 📦 Repositories | ⭐ Stars | 🍴 Forks | 👥 Followers | 🔀 Pull requests | 🐛 Issues | 🤝 Contributed to |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| 94 | 19 | 4 | 21 | 18 | 1 | 0 |
+| 95 | 19 | 4 | 21 | 18 | 1 | 0 |
 
-## 🗓️ 1430 contributions in the last year
+## 🗓️ 1558 contributions in the last year
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="contribution-graph-dark.svg">
@@ -24,14 +24,14 @@ Senior Software Engineer and Architect with a proven track record of driving dig
 
 | Language | Usage | Share |
 | :-- | :-- | --: |
-| Python | `███████░░░░░░░░░░░░░` | 34.3% |
-| TypeScript | `████░░░░░░░░░░░░░░░░` | 20.2% |
-| JavaScript | `██░░░░░░░░░░░░░░░░░░` | 8.1% |
-| Jupyter Notebook | `██░░░░░░░░░░░░░░░░░░` | 8.1% |
-| C | `█░░░░░░░░░░░░░░░░░░░` | 5.5% |
-| HTML | `█░░░░░░░░░░░░░░░░░░░` | 5.2% |
-| C++ | `█░░░░░░░░░░░░░░░░░░░` | 4.7% |
-| Rust | `█░░░░░░░░░░░░░░░░░░░` | 3.8% |
+| Python | `██████████░░░░░░░░░░` | 51.0% |
+| TypeScript | `███░░░░░░░░░░░░░░░░░` | 15.6% |
+| JavaScript | `█░░░░░░░░░░░░░░░░░░░` | 5.9% |
+| Jupyter Notebook | `█░░░░░░░░░░░░░░░░░░░` | 5.9% |
+| C | `█░░░░░░░░░░░░░░░░░░░` | 4.0% |
+| HTML | `█░░░░░░░░░░░░░░░░░░░` | 3.8% |
+| C++ | `█░░░░░░░░░░░░░░░░░░░` | 3.4% |
+| Rust | `█░░░░░░░░░░░░░░░░░░░` | 2.8% |
 
 ## 🧰 Technologies & topics
 
@@ -46,5 +46,5 @@ Senior Software Engineer and Architect with a proven track record of driving dig
 </p>
 
 <p align="center">
-  <sub>Updated daily by GitHub Actions · last update 2026-11-30 14:49 -03</sub>
+  <sub>Updated daily by GitHub Actions · last update 2026-12-01 21:44 -03</sub>
 </p>
