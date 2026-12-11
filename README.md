@@ -13,7 +13,7 @@ Senior Software Engineer and Architect with a proven track record of driving dig
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | 96 | 19 | 4 | 21 | 18 | 1 | 0 |
 
-## 🗓️ 1810 contributions in the last year
+## 🗓️ 1824 contributions in the last year
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="contribution-graph-dark.svg">
@@ -25,10 +25,10 @@ Senior Software Engineer and Architect with a proven track record of driving dig
 | Language | Usage | Share |
 | :-- | :-- | --: |
 | Python | `█████████░░░░░░░░░░░` | 45.6% |
-| TypeScript | `███░░░░░░░░░░░░░░░░░` | 15.4% |
-| Rust | `███░░░░░░░░░░░░░░░░░` | 13.2% |
+| TypeScript | `███░░░░░░░░░░░░░░░░░` | 15.5% |
+| Rust | `███░░░░░░░░░░░░░░░░░` | 13.1% |
 | JavaScript | `█░░░░░░░░░░░░░░░░░░░` | 5.7% |
-| Jupyter Notebook | `█░░░░░░░░░░░░░░░░░░░` | 4.7% |
+| Jupyter Notebook | `█░░░░░░░░░░░░░░░░░░░` | 4.6% |
 | C | `█░░░░░░░░░░░░░░░░░░░` | 3.2% |
 | HTML | `█░░░░░░░░░░░░░░░░░░░` | 3.0% |
 | C++ | `█░░░░░░░░░░░░░░░░░░░` | 2.7% |
@@ -46,5 +46,5 @@ Senior Software Engineer and Architect with a proven track record of driving dig
 </p>
 
 <p align="center">
-  <sub>Updated daily by GitHub Actions · last update 2026-12-10 18:38 -03</sub>
+  <sub>Updated daily by GitHub Actions · last update 2026-12-11 19:40 -03</sub>
 </p>
